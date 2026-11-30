@@ -1,26 +1,26 @@
 class LlmWiki < Formula
   desc "Git-backed wiki engine with MCP server"
   homepage "https://github.com/geronimo-iia/llm-wiki"
-  version "1.0.1"
+  version "1.0.2"
   license "MIT OR Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/geronimo-iia/llm-wiki/releases/download/v1.0.1/aarch64-apple-darwin.tar.gz"
-      sha256 "fafbcffeee1d859094937540b3a2ee8a5051214070ced036200f27d5c6ebb88f"
+      url "https://github.com/geronimo-iia/llm-wiki/releases/download/v1.0.2/aarch64-apple-darwin.tar.gz"
+      sha256 "b53034d02bb5aaf027ea20c7152aa7cb1ac624c93cf8cf3f4e075f5665ea212f"
     else
-      url "https://github.com/geronimo-iia/llm-wiki/releases/download/v1.0.1/x86_64-apple-darwin.tar.gz"
-      sha256 "897bfd94bfec699ca209a09952b7aa65bbcfa7e92bb993d981f88d6baf3b7530"
+      url "https://github.com/geronimo-iia/llm-wiki/releases/download/v1.0.2/x86_64-apple-darwin.tar.gz"
+      sha256 "b35dce8f431f57b9400b6ddac6c1e27d8b64491c25e6b9a82d971ef095d1a2ab"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/geronimo-iia/llm-wiki/releases/download/v1.0.1/aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "ca85d91ef30c52f1e7b793566680e441fbaee558eb01f33988f7492cf61d4f24"
+      url "https://github.com/geronimo-iia/llm-wiki/releases/download/v1.0.2/aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "92a443c0c78d6514f722b6a595ce5ab293598431f0f584bc43bdebf387b8766e"
     else
-      url "https://github.com/geronimo-iia/llm-wiki/releases/download/v1.0.1/x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ebe8abc79db1a5b15589b18cc21065a215d370931d0ebcf2ab4903aa1f92d306"
+      url "https://github.com/geronimo-iia/llm-wiki/releases/download/v1.0.2/x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "80f8e55eb555c4c92b27d4c4fcd20e7efaf117313bcd65bc3ede833ffdcdc2ca"
     end
   end
 
